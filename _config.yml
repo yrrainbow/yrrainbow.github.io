@@ -27,7 +27,7 @@ author:
   location         : "Hangzhou, China"
   employer         : "Zhejiang University"
   pubmed           : 
-  googlescholar    :  # e.g., "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
+  googlescholar    : "https://scholar.google.com/citations?user=cTUz7ikAAAAJ"
   email            : "yangruiii@zju.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -67,6 +67,7 @@ include:
 exclude:
   - docs
   - google_scholar_crawler
+  - .agents
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
